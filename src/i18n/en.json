@@ -1,0 +1,129 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "experience": "Experience",
+    "skills": "Skills",
+    "projects": "Projects",
+    "education": "Education",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "name": "Your Name",
+    "title": "Full-Stack Engineer",
+    "subtitle": "Passionate about crafting elegant code and building exceptional digital experiences",
+    "cta": "View Work",
+    "contact": "Contact Me"
+  },
+  "about": {
+    "label": "ABOUT",
+    "title": "$ cd ./about",
+    "description": "I'm a passionate full-stack engineer focused on building high-performance, scalable web applications. With X years of development experience, I specialize in transforming complex business requirements into clean, elegant technical solutions.",
+    "stats": {
+      "experience": "Years Experience",
+      "projects": "Projects Done",
+      "clients": "Clients Served",
+      "commits": "Code Commits"
+    }
+  },
+  "experience": {
+    "label": "EXPERIENCE",
+    "title": "$ cat ./experience.log",
+    "items": [
+      {
+        "company": "Tech Company",
+        "role": "Senior Frontend Engineer",
+        "period": "2022 - Present",
+        "description": "Led frontend architecture design and development for core products. Spearheaded performance optimization, reducing first-screen load time by 60%.",
+        "tech": ["React", "TypeScript", "Node.js"]
+      },
+      {
+        "company": "Internet Company",
+        "role": "Full-Stack Engineer",
+        "period": "2020 - 2022",
+        "description": "Participated in e-commerce platform full-stack development. Independently completed microservice transformation of the order system, supporting millions of daily orders.",
+        "tech": ["Vue", "Go", "PostgreSQL"]
+      },
+      {
+        "company": "Startup",
+        "role": "Frontend Developer",
+        "period": "2018 - 2020",
+        "description": "Built company website and admin dashboard from scratch. Established frontend engineering practices and CI/CD workflows.",
+        "tech": ["JavaScript", "React", "Webpack"]
+      }
+    ]
+  },
+  "skills": {
+    "label": "SKILLS",
+    "title": "$ ls ./skills --tree",
+    "categories": [
+      {
+        "name": "Frontend",
+        "items": ["React", "Vue", "TypeScript", "Tailwind CSS", "Next.js"]
+      },
+      {
+        "name": "Backend",
+        "items": ["Node.js", "Go", "Python", "PostgreSQL", "Redis"]
+      },
+      {
+        "name": "Tools",
+        "items": ["Git", "Docker", "Linux", "CI/CD", "AWS"]
+      }
+    ]
+  },
+  "projects": {
+    "label": "PROJECTS",
+    "title": "$ find ./projects -name '*.md'",
+    "items": [
+      {
+        "name": "Terminal Portfolio",
+        "description": "A geek-style personal portfolio website built with React + TypeScript + Tailwind CSS.",
+        "tech": ["React", "TypeScript", "Tailwind CSS"],
+        "github": "#",
+        "demo": "#"
+      },
+      {
+        "name": "Cloud Sync",
+        "description": "A real-time file sync tool based on WebSocket, supporting end-to-end encryption and resume transfers.",
+        "tech": ["Go", "WebSocket", "SQLite"],
+        "github": "#",
+        "demo": "#"
+      },
+      {
+        "name": "API Gateway",
+        "description": "A lightweight API gateway supporting rate limiting, circuit breaking, and canary deployments, handling 10K QPS on a single machine.",
+        "tech": ["Go", "Redis", "Docker"],
+        "github": "#",
+        "demo": "#"
+      }
+    ]
+  },
+  "education": {
+    "label": "EDUCATION",
+    "title": "$ echo $EDUCATION",
+    "items": [
+      {
+        "school": "University",
+        "degree": "Computer Science · Bachelor",
+        "period": "2014 - 2018",
+        "description": "GPA: 3.8/4.0 · Outstanding Graduate"
+      }
+    ]
+  },
+  "contact": {
+    "label": "CONTACT",
+    "title": "$ echo $CONTACT",
+    "description": "Have a project or idea? Feel free to reach out.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send",
+    "sending": "Sending...",
+    "success": "Message sent!",
+    "error": "Failed to send, please try again later"
+  },
+  "footer": {
+    "copyright": "© 2024 All rights reserved"
+  }
+}

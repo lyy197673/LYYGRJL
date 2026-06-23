@@ -1,0 +1,129 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于",
+    "experience": "经历",
+    "skills": "技能",
+    "projects": "作品",
+    "education": "教育",
+    "contact": "联系"
+  },
+  "hero": {
+    "greeting": "你好，我是",
+    "name": "你的名字",
+    "title": "全栈工程师",
+    "subtitle": "热爱创造优雅的代码，构建出色的数字体验",
+    "cta": "查看作品",
+    "contact": "联系我"
+  },
+  "about": {
+    "label": "关于我",
+    "title": "$ cd ./about",
+    "description": "我是一名充满热情的全栈工程师，专注于构建高性能、可扩展的Web应用。拥有X年的开发经验，擅长将复杂的业务需求转化为简洁优雅的技术方案。",
+    "stats": {
+      "experience": "年经验",
+      "projects": "完成项目",
+      "clients": "服务客户",
+      "commits": "代码提交"
+    }
+  },
+  "experience": {
+    "label": "工作经历",
+    "title": "$ cat ./experience.log",
+    "items": [
+      {
+        "company": "某科技公司",
+        "role": "高级前端工程师",
+        "period": "2022 - 至今",
+        "description": "负责核心产品的前端架构设计与开发，主导了性能优化项目，将首屏加载时间降低了60%。",
+        "tech": ["React", "TypeScript", "Node.js"]
+      },
+      {
+        "company": "某互联网公司",
+        "role": "全栈工程师",
+        "period": "2020 - 2022",
+        "description": "参与电商平台的全栈开发，独立完成了订单系统微服务化改造，支撑日均百万级订单。",
+        "tech": ["Vue", "Go", "PostgreSQL"]
+      },
+      {
+        "company": "某创业公司",
+        "role": "前端开发工程师",
+        "period": "2018 - 2020",
+        "description": "从零搭建了公司官网和管理后台，建立了前端工程化体系和CI/CD流程。",
+        "tech": ["JavaScript", "React", "Webpack"]
+      }
+    ]
+  },
+  "skills": {
+    "label": "技能专长",
+    "title": "$ ls ./skills --tree",
+    "categories": [
+      {
+        "name": "前端",
+        "items": ["React", "Vue", "TypeScript", "Tailwind CSS", "Next.js"]
+      },
+      {
+        "name": "后端",
+        "items": ["Node.js", "Go", "Python", "PostgreSQL", "Redis"]
+      },
+      {
+        "name": "工具",
+        "items": ["Git", "Docker", "Linux", "CI/CD", "AWS"]
+      }
+    ]
+  },
+  "projects": {
+    "label": "项目作品",
+    "title": "$ find ./projects -name '*.md'",
+    "items": [
+      {
+        "name": "Terminal Portfolio",
+        "description": "一个极客风格的个人简历网站，使用 React + TypeScript + Tailwind CSS 构建。",
+        "tech": ["React", "TypeScript", "Tailwind CSS"],
+        "github": "#",
+        "demo": "#"
+      },
+      {
+        "name": "Cloud Sync",
+        "description": "基于 WebSocket 的实时文件同步工具，支持端到端加密和断点续传。",
+        "tech": ["Go", "WebSocket", "SQLite"],
+        "github": "#",
+        "demo": "#"
+      },
+      {
+        "name": "API Gateway",
+        "description": "轻量级 API 网关，支持限流、熔断、灰度发布，单机支撑 10K QPS。",
+        "tech": ["Go", "Redis", "Docker"],
+        "github": "#",
+        "demo": "#"
+      }
+    ]
+  },
+  "education": {
+    "label": "教育背景",
+    "title": "$ echo $EDUCATION",
+    "items": [
+      {
+        "school": "某大学",
+        "degree": "计算机科学与技术 · 本科",
+        "period": "2014 - 2018",
+        "description": "GPA: 3.8/4.0 · 校级优秀毕业生"
+      }
+    ]
+  },
+  "contact": {
+    "label": "联系我",
+    "title": "$ echo $CONTACT",
+    "description": "有项目合作或交流想法？欢迎随时联系我。",
+    "name": "姓名",
+    "email": "邮箱",
+    "message": "留言",
+    "send": "发送",
+    "sending": "发送中...",
+    "success": "消息已发送！",
+    "error": "发送失败，请稍后重试"
+  },
+  "footer": {
+    "copyright": "© 2024 保留所有权利"
+  }
+}
